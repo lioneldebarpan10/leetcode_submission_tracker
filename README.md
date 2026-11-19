@@ -193,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/0678-valid-parenthesis-string) |
 | [0686-repeated-string-match](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/0686-repeated-string-match) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 ## String Matching
 |  |
 | ------- |
