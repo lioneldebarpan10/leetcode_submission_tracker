@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1267-count-servers-that-communicate](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/1267-count-servers-that-communicate) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3693-climbing-stairs-ii](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/3693-climbing-stairs-ii) |
@@ -342,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/0695-max-area-of-island) |
+| [1267-count-servers-that-communicate](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/1267-count-servers-that-communicate) |
 ## Binary Tree
 |  |
 | ------- |
@@ -383,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/0695-max-area-of-island) |
 | [0994-rotting-oranges](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/0994-rotting-oranges) |
+| [1267-count-servers-that-communicate](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/1267-count-servers-that-communicate) |
 ## DP on Trees
 |  |
 | ------- |
@@ -437,6 +440,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/0695-max-area-of-island) |
 | [0835-image-overlap](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/0835-image-overlap) |
 | [0994-rotting-oranges](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/0994-rotting-oranges) |
+| [1267-count-servers-that-communicate](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/1267-count-servers-that-communicate) |
 ## Memoization
 |  |
 | ------- |
@@ -497,6 +501,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/0347-top-k-frequent-elements) |
+| [1267-count-servers-that-communicate](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/1267-count-servers-that-communicate) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -513,6 +518,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/0695-max-area-of-island) |
+| [1267-count-servers-that-communicate](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/1267-count-servers-that-communicate) |
 ## Queue
 |  |
 | ------- |
