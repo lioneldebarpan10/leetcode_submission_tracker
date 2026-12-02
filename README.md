@@ -145,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/3871-count-commas-in-range-ii) |
+| [3993-maximum-value-of-an-alternating-sequence](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/3993-maximum-value-of-an-alternating-sequence) |
 ## Two Pointers
 |  |
 | ------- |
@@ -248,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3993-maximum-value-of-an-alternating-sequence](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/3993-maximum-value-of-an-alternating-sequence) |
 ## Bracket Sequences
 |  |
 | ------- |
