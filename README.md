@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0343-integer-break](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/0343-integer-break) |
 | [0509-fibonacci-number](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/0509-fibonacci-number) |
 | [0836-rectangle-overlap](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/0836-rectangle-overlap) |
+| [1201-ugly-number-iii](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/1201-ugly-number-iii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/3871-count-commas-in-range-ii) |
@@ -481,6 +482,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1201-ugly-number-iii](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/1201-ugly-number-iii) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -605,6 +607,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/1201-ugly-number-iii) |
 ## Trie
 |  |
 | ------- |
@@ -641,4 +644,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/0127-word-ladder) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/lioneldebarpan10/leetcode_submission_tracker/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
